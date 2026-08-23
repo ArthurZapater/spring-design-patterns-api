@@ -16,6 +16,8 @@ public class OpenApiConfig {
                         .title("Lab Padrões de Projeto Spring - API")
                         .description("API para gerenciamento de clientes e endereços, com integração ao ViaCEP")
                         .version("v0.0.1")
-                        .license(new License().name("Apache 2.0").url("http://springdoc.org")));
+                        .license(new License()
+                                .name("MIT License")
+                                .url("https://github.com/ArthurZapater/spring-design-patterns-api/blob/main/LICENSE")));
     }
 }
