@@ -30,6 +30,9 @@ application-*-local.yml
 *.p12
 *.jks
 
+### Ferramentas locais de IA ###
+.claude/
+
 ### STS ###
 .apt_generated
 .classpath
