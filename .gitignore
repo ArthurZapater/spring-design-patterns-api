@@ -1,0 +1,75 @@
+### Maven / Build ###
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+.mvn/wrapper/maven-wrapper.jar
+
+### Spring Boot ###
+HELP.md
+
+### Logs ###
+*.log
+logs/
+spring.log
+
+### Banco de dados local (H2 em modo arquivo) ###
+*.db
+*.mv.db
+*.trace.db
+*.lock.db
+
+### Configuração local e segredos (NUNCA versionar) ###
+.env
+.env.*
+application-local.properties
+application-local.yml
+application-*-local.properties
+application-*-local.yml
+*.pem
+*.key
+*.p12
+*.jks
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### Eclipse ###
+.metadata
+bin/
+tmp/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Sistema operacional ###
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
